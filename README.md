@@ -59,15 +59,31 @@
 </div>
 
 
-// Requirement 3: Arrow function 1 & Requirement 2: Spread operator on objects
-const mergeObj = (obj1, obj2) => ({ ...obj1, ...obj2 });
-// Requirement 3: Arrow function 2
-const printObj = (obj) => console.log(obj);
+// Requirement 1: Class 1
+class Shape {
+  // Requirement 3: Polymorphism base method
+  draw() { return "Drawing a shape."; }
+}
 
-// Requirement 1: Object literal 1
-const baseInfo = { name: "Goy", role: "Jungler" };
-// Requirement 1: Object literal 2
-const extraInfo = { location: "Calbayog", status: "Active" };
+// Requirement 1: Class 2 & Requirement 2: Inheritance
+class Circle extends Shape {
+  // Requirement 3: Polymorphism overridden method 1
+  draw() { return "Drawing a circle."; }
+}
 
-const fullUser = mergeObj(baseInfo, extraInfo);
-printObj(fullUser);
+// Requirement 1: Class 3 & Requirement 2: Inheritance
+class Square extends Shape {
+  // Requirement 3: Polymorphism overridden method 2
+  draw() { return "Drawing a square."; }
+}
+
+// Requirement 4: Object instance 1
+const s1 = new Shape();
+// Requirement 4: Object instance 2
+const s2 = new Circle();
+// Requirement 4: Object instance 3
+const s3 = new Square();
+
+console.log(s1.draw());
+console.log(s2.draw());
+console.log(s3.draw());
