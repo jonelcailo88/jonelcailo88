@@ -58,3 +58,8 @@ const addTen = (x) => x + 10;
 
 // Requirement 2: Arrow function 2
 const addTen = (x) => x + 10;
+
+// Requirement 3: Const variable 1
+const setA = [1, 2, 3];
+// Requirement 3: Const variable 2
+const setB = [4, 5, 6];
