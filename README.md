@@ -55,3 +55,6 @@
 const square = (x) => x * x;
 // Requirement 2: Arrow function 2
 const addTen = (x) => x + 10;
+
+// Requirement 2: Arrow function 2
+const addTen = (x) => x + 10;
