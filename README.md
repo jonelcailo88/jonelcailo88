@@ -40,29 +40,34 @@
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
 
-// Requirement 3: Let variable 1 & Requirement 3: Array (list)
-let list = [3, 12, 5, 18, 7];
-// Requirement 3: Let variable 2
-let evenSum = 0;
-// Requirement 3: Let variable 3
-let oddSum = 0;
-
-// Requirement 1: Loop 1
-for (let i = 0; i < list.length; i++) {
-  // Requirement 2: Conditional 1
-  if (list[i] % 2 === 0) {
-    evenSum += list[i];
+// Requirement 1: Class 1
+class Account {
+  constructor(balance) {
+    this.balance = balance;
+  }
+  // Requirement 3: Method 1
+  withdraw(amount) {
+    // Requirement 4: Conditional 1
+    if (this.balance >= amount) {
+      this.balance -= amount;
+      return true;
+    }
+    return false;
   }
 }
 
-let k = 0;
-// Requirement 1: Loop 2
-while (k < list.length) {
-  // Requirement 2: Conditional 2
-  if (list[k] % 2 !== 0) {
-    oddSum += list[k];
+// Requirement 1: Class 2 & Requirement 2: Inheritance
+class SavingsAccount extends Account {
+  // Requirement 3: Method 2
+  checkStatus() {
+    // Requirement 4: Conditional 2
+    if (this.balance < 100) {
+      return "Low Balance";
+    }
+    return "Healthy Balance";
   }
-  k++;
 }
 
-console.log(evenSum, oddSum);
+const acc = new SavingsAccount(150);
+acc.withdraw(60);
+console.log(acc.checkStatus());
