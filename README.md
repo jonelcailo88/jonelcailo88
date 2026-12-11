@@ -73,3 +73,8 @@ const [c3, c4] = colors2;
 console.log(`Primary palette: ${c1} and ${c3}`);
 // Requirement 3: Template literal 2
 console.log(`Secondary palette: ${c2} and ${c4}`);
+
+// Requirement 3: Const variable 1
+const x = 10;
+// Requirement 3: Const variable 2
+const y = 20;
