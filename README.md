@@ -59,29 +59,15 @@
 </div>
 
 
-// Requirement 1: Class 1
-class BankAccount {
-  // Requirement 2: Encapsulation (private field)
-  #balance = 0;
-  constructor(initialBalance) {
-    this.#balance = initialBalance;
-  }
-  // Requirement 3: Method 1
-  deposit(amount) {
-    // Requirement 4: Conditional
-    if (amount > 0) {
-      this.#balance += amount;
-    }
-  }
-  // Requirement 3: Method 2
-  getBalance() {
-    return this.#balance;
-  }
-}
+// Requirement 3: Arrow function 1 & Requirement 2: Spread operator on objects
+const mergeObj = (obj1, obj2) => ({ ...obj1, ...obj2 });
+// Requirement 3: Arrow function 2
+const printObj = (obj) => console.log(obj);
 
-// Requirement 1: Class 2
-class SavingsAccount extends BankAccount {
-  addInterest() {
-    this.deposit(this.getBalance() * 0.05);
-  }
-}
+// Requirement 1: Object literal 1
+const baseInfo = { name: "Goy", role: "Jungler" };
+// Requirement 1: Object literal 2
+const extraInfo = { location: "Calbayog", status: "Active" };
+
+const fullUser = mergeObj(baseInfo, extraInfo);
+printObj(fullUser);
