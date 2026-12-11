@@ -1,3 +1,4 @@
+
 <div align="center">
 
 # Hi there, I'm Jonel Cailo 👋
@@ -16,10 +17,10 @@
 ### 👨‍💻 About Me
 
 - 🎓 Currently pursuing a **Bachelor of Science in Information Technology**
-- 🌱 Learning full-stack web development, database management, and software engineering
-- 💡 Passionate about building clean, practical software solutions
-- 🤝 Open to collaborating on student projects, open-source tools, and web apps
-- ⚡ Fun fact: Fuelled by coffee and late-night debugging sessions
+- 🌱 Just starting my coding journey and learning the basics of programming and web development
+- 💡 Practicing by building small projects and trying to understand how things work step by step
+- 🤝 Always happy to learn from others and work on simple beginner-friendly projects
+- ⚡ Fun fact: Still figuring out Git and GitHub, one commit at a time
 
 ---
 
@@ -55,4 +56,4 @@
 
 <div align="center">
   <i>"Code is like humor. When you have to explain it, it’s bad."</i>
-  
+</div>
