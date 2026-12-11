@@ -53,13 +53,6 @@
 
 ---
 
-### 📌 Featured Projects
-
-- **[Project Name 1](https://github.com/jonelcailo88/repo-1)** — Brief description of your capstone, school project, or personal app.
-- **[Project Name 2](https://github.com/jonelcailo88/repo-2)** — Brief description of another project and the tech stack used.
-
----
-
 <div align="center">
   <i>"Code is like humor. When you have to explain it, it’s bad."</i>
-</div>
+  
