@@ -51,30 +51,7 @@
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=jonelcailo88&layout=compact&theme=tokyonight)
 
 </div>
-
----
-
-<div align="center">
-  <i>"Code is like humor. When you have to explain it, it’s bad."</i>
-</div>
-
-
-// Requirement 1: Array 1
-const colors1 = ["red", "green"];
-// Requirement 1: Array 2
-const colors2 = ["blue", "yellow"];
-
-// Requirement 2: Destructured array 1
-const [c1, c2] = colors1;
-// Requirement 2: Destructured array 2
-const [c3, c4] = colors2;
-
-// Requirement 3: Template literal 1
-console.log(`Primary palette: ${c1} and ${c3}`);
-// Requirement 3: Template literal 2
-console.log(`Secondary palette: ${c2} and ${c4}`);
-
-// Requirement 3: Const variable 1
-const x = 10;
-// Requirement 3: Const variable 2
-const y = 20;
+// Requirement 2: Arrow function 1
+const square = (x) => x * x;
+// Requirement 2: Arrow function 2
+const addTen = (x) => x + 10;
