@@ -40,34 +40,3 @@
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
 
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-
-![Jonel's GitHub stats](https://github-readme-stats.vercel.app/api?username=jonelcailo88&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=jonelcailo88&layout=compact&theme=tokyonight)
-
-</div>
-// Requirement 2: Arrow function 1
-const square = (x) => x * x;
-// Requirement 2: Arrow function 2
-const addTen = (x) => x + 10;
-
-// Requirement 2: Arrow function 2
-const addTen = (x) => x + 10;
-
-// Requirement 3: Const variable 1
-const setA = [1, 2, 3];
-// Requirement 3: Const variable 2
-const setB = [4, 5, 6];
-
-
-// Requirement 1: Array using .map() (Array 1)
-const mappedA = setA.map((n) => square(n));
-// Requirement 1: Array using .map() (Array 2)
-const mappedB = setB.map((n) => addTen(n));
-
-console.log(mappedA, mappedB);
