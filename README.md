@@ -68,3 +68,8 @@ const colors2 = ["blue", "yellow"];
 const [c1, c2] = colors1;
 // Requirement 2: Destructured array 2
 const [c3, c4] = colors2;
+
+// Requirement 3: Template literal 1
+console.log(`Primary palette: ${c1} and ${c3}`);
+// Requirement 3: Template literal 2
+console.log(`Secondary palette: ${c2} and ${c4}`);
